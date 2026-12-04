@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "repos": {
   "arnegiacomo/fugleramme": [
    {
@@ -2665,9 +2665,33 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycp6oy/",
+    "title": "Qwen4-35B-A3B: DFlash2 support PR for llama.cpp, 2x speed on code tests up to 400 tps on 5090",
+    "points": 38,
+    "date": "2026-12-04"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc3q8w/",
+    "title": "Qwen4 support merged in llama.cpp",
+    "points": 728,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc1lhc/",
+    "title": "llama.cpp has a qwen4 pr",
+    "points": 277,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya12m3/",
     "title": "model : add Apertus v1.5 text support by MichelRosselli · Pull Request #32880 · ggml-org/llama.cpp",
-    "points": 22,
+    "points": 27,
     "date": "2026-12-01"
    },
    {
@@ -2675,7 +2699,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
-    "points": 793,
+    "points": 815,
     "date": "2026-11-30"
    },
    {
@@ -3768,6 +3792,14 @@
    }
   ],
   "9r4n4y/ProjectsorSkills": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycli67/",
+    "title": "minimax m4 {open weights coming soon}  vs opus 5.5",
+    "points": 37,
+    "date": "2026-12-04"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -6111,6 +6143,14 @@
    {
     "source": "reddit",
     "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yb3jjy/",
+    "title": "[ Removed by moderator ]",
+    "points": 18,
+    "date": "2026-12-02"
+   },
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1wjrgon/",
     "title": "Warpgate Bastion 0.29 adds just-in-time session approvals",
     "points": 31,
@@ -6632,6 +6672,14 @@
    }
   ],
   "NousResearch/hermes-agent": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb9117/",
+    "title": "We post-trained Inkling 2 mini to run Hermes agent locally with 38% fewer output tokens",
+    "points": 34,
+    "date": "2026-12-02"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -8613,6 +8661,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycgxve/",
+    "title": "Qwen4-35B-A3B (UD-Q4_K_M) on 2x RTX 3060 (12GB) via PolyStrata — Quick Guide + Visual",
+    "points": 23,
+    "date": "2026-12-04"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y3eb0r/",
     "title": "Community standards: contributing to llama.cpp vs to new engines like Strata",
     "points": 186,
@@ -9003,9 +9059,25 @@
    {
     "source": "reddit",
     "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1ycmc8a/",
+    "title": "\"Ordo\" (kotlin code)",
+    "points": 33,
+    "date": "2026-12-04"
+   },
+   {
+    "source": "reddit",
+    "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1yc0e56/",
+    "title": "\"glarea\" (kotlin code)",
+    "points": 68,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y5wneo/",
     "title": "\"Numen\" (kotlin code)",
-    "points": 26,
+    "points": 32,
     "date": "2026-11-26"
    },
    {
@@ -10077,7 +10149,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y6oncm/",
     "title": "[ Removed by moderator ]",
-    "points": 20,
+    "points": 24,
     "date": "2026-11-27"
    },
    {
@@ -10323,6 +10395,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybj6bt/",
+    "title": "New LlamAmpere: Inkling 2 Mini at 189 TPS @ 100K depth; 23% faster than Maya, with 98.0% Top-1; 27B at 121 TPS @ 100k ctx depth, with 98.2% Top-1, with support for looped 27b + QFN",
+    "points": 25,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y4266j/",
     "title": "Inkling 2 mini on 1x3090: 125 TPS at 100k tok depth, 1700 pp/s, 401K ctx, same KLD as UD-4K XL; 3x faster than stock llama.cpp",
     "points": 21,
@@ -10445,7 +10525,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaf1ab/",
     "title": "Inkling 2 Mini on 16GB VRAM — 14.3GB selective-precision GGUF with 17–68% lower KL divergence than 13 tested community quants",
-    "points": 18,
+    "points": 40,
     "date": "2026-12-01"
    },
    {
@@ -11695,7 +11775,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9qw51/",
     "title": "Development of Heretic has been transferred to Vinay Umrethe, co-maintainer originally responsible for its abliteration datasets, refusal detection, reproducible runs, and Grimoire model archive",
-    "points": 1057,
+    "points": 1100,
     "date": "2026-12-01"
    },
    {
@@ -11703,7 +11783,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50676672",
     "title": "Farewell",
-    "points": 1175,
+    "points": 1181,
     "date": "2026-11-28"
    },
    {
@@ -12165,7 +12245,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y57m1p/",
     "title": "I designed a decent, inexpensive RF detection gadget 🔍📡",
-    "points": 55,
+    "points": 59,
     "date": "2026-11-25"
    },
    {
@@ -13679,7 +13759,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50637220",
     "title": "The matrix multiplication exponent is nine fourths [pdf]",
-    "points": 1078,
+    "points": 1079,
     "date": "2026-11-25"
    },
    {
@@ -14005,7 +14085,7 @@
     "where": "r/osdev",
     "url": "https://www.reddit.com/r/osdev/comments/1y98j81/",
     "title": "Added basic networking :D",
-    "points": 46,
+    "points": 47,
     "date": "2026-11-30"
    },
    {
@@ -16470,6 +16550,14 @@
    }
   ],
   "SamsungLabs/LittleBit": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybl1zh/",
+    "title": "SamsungLabs LittleBit-2 on Github (paper linked as well)",
+    "points": 34,
+    "date": "2026-12-03"
+   },
    {
     "source": "hn",
     "where": "Hacker News",
@@ -20019,6 +20107,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycgwoy/",
+    "title": "Qwen4-35B-A3B + 5090 + Basalt Early Benchmarks",
+    "points": 101,
+    "date": "2026-12-04"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y1x7zo/",
     "title": "Basalt: Inkling 2 Mini on one 5090 at up to 613 tok/s decode and 14.100 tok/s prefill (NVFP4)",
     "points": 527,
@@ -22467,7 +22563,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9d7hm/",
     "title": "EXL3 quants for Inkling2Mini are up",
-    "points": 45,
+    "points": 46,
     "date": "2026-11-30"
    },
    {
@@ -22894,6 +22990,14 @@
    }
   ],
   "solvingSteve/Gevva0": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yby0qn/",
+    "title": "I know Kung-fu? Introducing LUMEN: Plug & Play Intelligence for any LLM",
+    "points": 36,
+    "date": "2026-12-03"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -24101,9 +24205,25 @@
    {
     "source": "reddit",
     "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1ycdpge/",
+    "title": "vertigo",
+    "points": 38,
+    "date": "2026-12-04"
+   },
+   {
+    "source": "reddit",
+    "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1yakdvf/",
+    "title": "opartblaze vortex",
+    "points": 57,
+    "date": "2026-12-02"
+   },
+   {
+    "source": "reddit",
+    "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y9qzmu/",
     "title": "Perlin malachite",
-    "points": 97,
+    "points": 104,
     "date": "2026-12-01"
    },
    {
@@ -24119,7 +24239,7 @@
     "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y6jt64/",
     "title": "Constructivist Eclipse loop",
-    "points": 32,
+    "points": 39,
     "date": "2026-11-27"
    },
    {
@@ -24127,7 +24247,7 @@
     "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y5npzz/",
     "title": "Constructivist Eclipse",
-    "points": 71,
+    "points": 86,
     "date": "2026-11-26"
    },
    {
@@ -26113,7 +26233,7 @@
     "where": "r/osdev",
     "url": "https://www.reddit.com/r/osdev/comments/1ya1d7b/",
     "title": "TETRIS!",
-    "points": 22,
+    "points": 27,
     "date": "2026-12-01"
    },
    {
@@ -27049,6 +27169,14 @@
    {
     "source": "reddit",
     "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yb4p7j/",
+    "title": "Six weeks ago I shared my self-hosted home inventory. 650+ GH stars later",
+    "points": 20,
+    "date": "2026-12-02"
+   },
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1xowqv6/",
     "title": "Kept: a self-hosted home inventory that knows where things are and what's due",
     "points": null,
@@ -27330,6 +27458,14 @@
    }
   ],
   "alkove-ai/alkove": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y94nbq/",
+    "title": "Tiny on-device voice front-end for local assistants is out of preview: 5 models, 6.8 MB, Apache-2.0",
+    "points": 38,
+    "date": "2026-11-30"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -28493,7 +28629,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5hhh/",
     "title": "Inkling-2-Mini-pi-adapted: a LoRA adapter that makes Inkling 2 Mini high use ~40% fewer tokens on Pi harness",
-    "points": 52,
+    "points": 62,
     "date": "2026-12-01"
    },
    {
@@ -31649,7 +31785,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya2y7d/",
     "title": "Speed benchmark: M3 Ultra vs M5 Ultra on 6 popular models",
-    "points": 22,
+    "points": 26,
     "date": "2026-12-01"
    },
    {
@@ -32095,7 +32231,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya10ie/",
     "title": "Betelgeuse v0.9 Now runs Inkling 2 mini (NVFP4) up to 90 tok/s , 1200pp/s  on a RTX 3060 12GB + 16GB , 1 Million KV Cache squeezed to 864 MB!",
-    "points": 42,
+    "points": 52,
     "date": "2026-12-01"
    },
    {
@@ -34416,6 +34552,14 @@
    }
   ],
   "lordnordic-debug/StradaOS": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yc2qer/",
+    "title": "StradaOS v2.44 - My cheap Chinese head unit now shows my phone's screen: no cable, no adapter, no mobile data",
+    "points": 42,
+    "date": "2026-12-03"
+   },
    {
     "source": "reddit",
     "where": "r/coolgithubprojects",
@@ -36805,6 +36949,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybtiqu/",
+    "title": "Add qwen4 by vasqu · Pull Request #51678 · huggingface/transformers",
+    "points": 339,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xv5svo/",
     "title": "I trained DiffusionGemma to be an abstract expressionist",
     "points": 31,
@@ -37537,7 +37689,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5307/",
     "title": "Granite Vision 5.0 4B is now available through AMD Loom with enhanced performance",
-    "points": 42,
+    "points": 44,
     "date": "2026-12-01"
    },
    {
@@ -37574,6 +37726,14 @@
    }
   ],
   "ROCm/hrx-system": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd0wk/",
+    "title": "What's the over/under on Loom taking off?",
+    "points": 15,
+    "date": "2026-12-02"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -37991,7 +38151,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50558906",
     "title": "Someone reported java4shell bug in September 2026",
-    "points": 463,
+    "points": 464,
     "date": "2026-11-19"
    }
   ],
@@ -38011,7 +38171,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50576232",
     "title": "Finite-time blow-up for the Navier–Stokes equations",
-    "points": 327,
+    "points": 328,
     "date": "2026-11-20"
    },
    {
@@ -38701,7 +38861,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5hhh/",
     "title": "Inkling-2-Mini-pi-adapted: a LoRA adapter that makes Inkling 2 Mini high use ~40% fewer tokens on Pi harness",
-    "points": 52,
+    "points": 62,
     "date": "2026-12-01"
    },
    {
@@ -39775,6 +39935,14 @@
    {
     "source": "reddit",
     "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ybcwug/",
+    "title": "Rust for Everyone: a free beginner Rust book you can read right on GitHub, in 15 languages, with a PDF for each",
+    "points": 237,
+    "date": "2026-12-02"
+   },
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1y12hcr/",
     "title": "rust-anything 2.0 is out 🦀 I ported Prettier to Rust in ~17 hours: 19x faster CLI, and all 17,224 recorded runs match byte for byte",
     "points": 89,
@@ -40091,6 +40259,14 @@
    {
     "source": "reddit",
     "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ybzz6k/",
+    "title": "Melo: a free, open-source YouTube Music client for Android with Spotify integration (541 stars in 3 weeks)",
+    "points": 41,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1y6kamt/",
     "title": "Built Melo, an open-source YouTube Music Client | 10K downloads and 250+ stars in one week!",
     "points": 39,
@@ -40151,7 +40327,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50541047",
     "title": "Show HN: An ASCII cell aquarium for your terminal",
-    "points": 70,
+    "points": 71,
     "date": "2026-11-18"
    }
   ],
@@ -40209,7 +40385,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50607261",
     "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-    "points": 630,
+    "points": 631,
     "date": "2026-11-23"
    }
   ],
@@ -40247,7 +40423,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50610318",
     "title": "Nospeaker ─ Make your MacBook's trackpad talk using its haptic motor",
-    "points": 334,
+    "points": 335,
     "date": "2026-11-23"
    }
   ],
@@ -40929,7 +41105,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50619103",
     "title": "GPUI is getting its own repository",
-    "points": 388,
+    "points": 389,
     "date": "2026-11-23"
    }
   ],
@@ -40939,7 +41115,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50707904",
     "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-    "points": 311,
+    "points": 313,
     "date": "2026-11-30"
    },
    {
@@ -41116,6 +41292,14 @@
   "luruke/browser-2027": [
    {
     "source": "reddit",
+    "where": "r/web_design",
+    "url": "https://www.reddit.com/r/web_design/comments/1y5xo9a/",
+    "title": "Things you can do with a browser in 2027",
+    "points": 17,
+    "date": "2026-11-26"
+   },
+   {
+    "source": "reddit",
     "where": "r/webdev",
     "url": "https://www.reddit.com/r/webdev/comments/1y3k754/",
     "title": "Things you can do with a browser in 2027",
@@ -41275,7 +41459,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50693390",
     "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-    "points": 65,
+    "points": 66,
     "date": "2026-11-29"
    }
   ],
@@ -41321,11 +41505,19 @@
   ],
   "brmmm3/zar-rs": [
    {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yb3blz/",
+    "title": "zar: A new archive format with history, deduplication, grep, FUSE mount, MCP server",
+    "points": 16,
+    "date": "2026-12-02"
+   },
+   {
     "source": "hn",
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50701857",
     "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
-    "points": 44,
+    "points": 51,
     "date": "2026-11-30"
    }
   ],
@@ -41345,7 +41537,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50701582",
     "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
-    "points": 32,
+    "points": 33,
     "date": "2026-11-30"
    }
   ],
@@ -41385,7 +41577,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9pnfw/",
     "title": "Someone used AI to rewrite Nvidia's Linux driver in Rust, and its unlocked clocks already beat the original",
-    "points": 1708,
+    "points": 1819,
     "date": "2026-12-01"
    },
    {
@@ -41393,7 +41585,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50698903",
     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "points": 933,
+    "points": 950,
     "date": "2026-11-30"
    }
   ],
@@ -41403,7 +41595,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50686688",
     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-    "points": 664,
+    "points": 667,
     "date": "2026-11-29"
    }
   ],
@@ -41441,7 +41633,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50657530",
     "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-    "points": 558,
+    "points": 559,
     "date": "2026-11-26"
    }
   ],
@@ -41479,7 +41671,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50669765",
     "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "points": 377,
+    "points": 378,
     "date": "2026-11-27"
    }
   ],
@@ -41509,17 +41701,25 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50687448",
     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-    "points": 260,
+    "points": 263,
     "date": "2026-11-29"
    }
   ],
   "alesha-pro/llm.asm": [
    {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/",
+    "title": "I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K ctx) bare-metal on an RTX 3090 from a single 528 KB pure assembly UEFI file (+44% vs llama.cpp CUDA)",
+    "points": 893,
+    "date": "2026-12-03"
+   },
+   {
     "source": "hn",
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50648365",
     "title": "Bare Metal Qwen",
-    "points": 239,
+    "points": 240,
     "date": "2026-11-25"
    }
   ],
@@ -41529,7 +41729,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50678290",
     "title": "iOS on iPod Nano",
-    "points": 212,
+    "points": 218,
     "date": "2026-11-28"
    }
   ],
@@ -41549,7 +41749,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50686422",
     "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
-    "points": 167,
+    "points": 177,
     "date": "2026-11-29"
    }
   ],
@@ -41569,7 +41769,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50677861",
     "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-    "points": 150,
+    "points": 153,
     "date": "2026-11-28"
    }
   ],
@@ -41579,7 +41779,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50684792",
     "title": "Hacker Laws",
-    "points": 141,
+    "points": 142,
     "date": "2026-11-29"
    }
   ],
@@ -41599,7 +41799,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50703504",
     "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-    "points": 118,
+    "points": 119,
     "date": "2026-11-30"
    }
   ],
@@ -41609,7 +41809,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50698780",
     "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-    "points": 106,
+    "points": 109,
     "date": "2026-11-30"
    }
   ],
@@ -41619,7 +41819,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50724245",
     "title": "Repository Is Maintained by the New Official Heretic Community",
-    "points": 103,
+    "points": 206,
     "date": "2026-12-02"
    },
    {
@@ -41627,7 +41827,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9qw51/",
     "title": "Development of Heretic has been transferred to Vinay Umrethe, co-maintainer originally responsible for its abliteration datasets, refusal detection, reproducible runs, and Grimoire model archive",
-    "points": 1057,
+    "points": 1100,
     "date": "2026-12-01"
    }
   ],
@@ -41647,7 +41847,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50672992",
     "title": "Civet: TypeScript superset that favors more types and less typing",
-    "points": 69,
+    "points": 70,
     "date": "2026-11-28"
    }
   ],
@@ -41656,8 +41856,8 @@
     "source": "hn",
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50724771",
-    "title": "TinyGo 0.45.0 Released",
-    "points": 64,
+    "title": "TinyGo 0.45.0",
+    "points": 305,
     "date": "2026-12-02"
    }
   ],
@@ -41755,7 +41955,7 @@
     "where": "r/GraphicsProgramming",
     "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1y59hac/",
     "title": "Metal PathTracer v4.0.0 public release",
-    "points": 23,
+    "points": 34,
     "date": "2026-11-25"
    },
    {
@@ -41773,7 +41973,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 73,
+    "points": 92,
     "date": "2026-11-30"
    }
   ],
@@ -41783,7 +41983,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 73,
+    "points": 92,
     "date": "2026-11-30"
    }
   ],
@@ -41793,7 +41993,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 73,
+    "points": 92,
     "date": "2026-11-30"
    }
   ],
@@ -41823,7 +42023,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y6la37/",
     "title": "Spoken World: Say it, and the world changes INSTANTLY",
-    "points": 247,
+    "points": 472,
     "date": "2026-11-27"
    }
   ],
@@ -41833,7 +42033,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y5xg7l/",
     "title": "Built a browser-based air combat game using three.js, WebGPU and real Himalayan terrain",
-    "points": 77,
+    "points": 121,
     "date": "2026-11-26"
    }
   ],
@@ -41843,7 +42043,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y5jiqc/",
     "title": "Simulated knots with real physics using threejs",
-    "points": 37,
+    "points": 44,
     "date": "2026-11-25"
    }
   ],
@@ -41863,7 +42063,7 @@
     "where": "r/godot",
     "url": "https://www.reddit.com/r/godot/comments/1yagop6/",
     "title": "Temu half life and euphoria",
-    "points": 66,
+    "points": 173,
     "date": "2026-12-01"
    }
   ],
@@ -41873,7 +42073,7 @@
     "where": "r/godot",
     "url": "https://www.reddit.com/r/godot/comments/1ya93g7/",
     "title": "I made this cool pixel river in Godot (Terrain3D)",
-    "points": 94,
+    "points": 155,
     "date": "2026-12-01"
    }
   ],
@@ -41883,7 +42083,7 @@
     "where": "r/godot",
     "url": "https://www.reddit.com/r/godot/comments/1ya93g7/",
     "title": "I made this cool pixel river in Godot (Terrain3D)",
-    "points": 94,
+    "points": 155,
     "date": "2026-12-01"
    }
   ],
@@ -41893,7 +42093,7 @@
     "where": "r/godot",
     "url": "https://www.reddit.com/r/godot/comments/1y9xs2x/",
     "title": "Angara FX: Particle System and VFX Asset Import from Unreal Engine",
-    "points": 47,
+    "points": 58,
     "date": "2026-12-01"
    }
   ],
@@ -41923,7 +42123,7 @@
     "where": "r/emulation",
     "url": "https://www.reddit.com/r/emulation/comments/1yaimh6/",
     "title": "Vista: PlayStation Vita games on the Nintendo Switch, running natively",
-    "points": 53,
+    "points": 129,
     "date": "2026-12-01"
    }
   ],
@@ -41953,7 +42153,7 @@
     "where": "r/emulation",
     "url": "https://www.reddit.com/r/emulation/comments/1y60joz/",
     "title": "Simple64X - new fork appears to continue discontinued Simple64 emulator",
-    "points": 44,
+    "points": 50,
     "date": "2026-11-26"
    }
   ],
@@ -42023,7 +42223,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yahaer/",
     "title": "Mallard 1.0 (9B/27B): 5.2x less KV cache than Qwen, same performance. Full context fits 12GB / 16GB cards",
-    "points": 111,
+    "points": 163,
     "date": "2026-12-01"
    }
   ],
@@ -42033,7 +42233,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaasvs/",
     "title": "BasinKV: Long context without the KV cache tax, No context slowdowns, drop-in RAM/NVMe KV offloading for llama.cpp, SGLang, and vLLM, no retraining, Supports models today.",
-    "points": 136,
+    "points": 252,
     "date": "2026-12-01"
    }
   ],
@@ -42043,7 +42243,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya2y7d/",
     "title": "Speed benchmark: M3 Ultra vs M5 Ultra on 6 popular models",
-    "points": 22,
+    "points": 26,
     "date": "2026-12-01"
    }
   ],
@@ -42063,7 +42263,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
-    "points": 793,
+    "points": 815,
     "date": "2026-11-30"
    },
    {
@@ -42081,7 +42281,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
-    "points": 793,
+    "points": 815,
     "date": "2026-11-30"
    },
    {
@@ -42099,7 +42299,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
-    "points": 793,
+    "points": 815,
     "date": "2026-11-30"
    },
    {
@@ -42107,7 +42307,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9bap0/",
     "title": "[Feat] [MI355X] qwen4_35b_a3b: Run Qwen4-35B-A3B's EAGLE verify steps in 11 persistent launches by yichiche · Pull Request #227 · sgl-project/sgl-amd-mono",
-    "points": 77,
+    "points": 80,
     "date": "2026-11-30"
    }
   ],
@@ -42117,7 +42317,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
-    "points": 793,
+    "points": 815,
     "date": "2026-11-30"
    }
   ],
@@ -42127,7 +42327,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fbx3/",
     "title": "I quantized Inkling-2-Mini to 2.43 bpw: half the KL of Unsloth's UD-IQ1_M at the same 8 GB",
-    "points": 24,
+    "points": 26,
     "date": "2026-11-30"
    }
   ],
@@ -42147,7 +42347,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9a5lp/",
     "title": "ibm-granite/granite-vision-5.0-4b · Hugging Face",
-    "points": 163,
+    "points": 165,
     "date": "2026-11-30"
    }
   ],
@@ -42167,7 +42367,7 @@
     "where": "r/dataisbeautiful",
     "url": "https://www.reddit.com/r/dataisbeautiful/comments/1y5dant/",
     "title": "[OC] 11.3 million UK commutes on an interactive map",
-    "points": 23,
+    "points": 32,
     "date": "2026-11-25"
    }
   ],
@@ -42207,7 +42407,7 @@
     "where": "r/Physics",
     "url": "https://www.reddit.com/r/Physics/comments/1y5st59/",
     "title": "I Tried Visualizing Rutherford Scattering by Evolving an Alpha Particle Wave-Packet",
-    "points": 48,
+    "points": 58,
     "date": "2026-11-26"
    }
   ],
@@ -42217,7 +42417,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1ya6svg/",
     "title": "HimitsuObfuscator: Whitelist-driven C/C++ obfuscator with LLVM 17",
-    "points": 16,
+    "points": 22,
     "date": "2026-12-01"
    }
   ],
@@ -42227,7 +42427,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y9t5py/",
     "title": "I used Claude to reverse-engineer my cheap smartwatch — now it runs a Ben 10 Omnitrix",
-    "points": 99,
+    "points": 116,
     "date": "2026-12-01"
    }
   ],
@@ -42237,7 +42437,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y9kaps/",
     "title": "Il2CppStudio – Open-source, pure-C# all-in-one decompiler that lifts Unity IL2CPP binaries directly into compilable C# code",
-    "points": 26,
+    "points": 30,
     "date": "2026-11-30"
    }
   ],
@@ -42277,7 +42477,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y6o1io/",
     "title": "GitHub - ljw097/relic: A open-sourced binary analyzer for cybersecurity",
-    "points": 21,
+    "points": 27,
     "date": "2026-11-27"
    }
   ],
@@ -42317,7 +42517,7 @@
     "where": "r/osdev",
     "url": "https://www.reddit.com/r/osdev/comments/1ya4app/",
     "title": "[banan-os] 4 year update",
-    "points": 18,
+    "points": 30,
     "date": "2026-12-01"
    }
   ],
@@ -42327,7 +42527,7 @@
     "where": "r/osdev",
     "url": "https://www.reddit.com/r/osdev/comments/1ya4app/",
     "title": "[banan-os] 4 year update",
-    "points": 18,
+    "points": 30,
     "date": "2026-12-01"
    }
   ],
@@ -42357,7 +42557,7 @@
     "where": "r/rust",
     "url": "https://www.reddit.com/r/rust/comments/1yamjdj/",
     "title": "Speeding up voice activity detection by... just doing less work",
-    "points": 17,
+    "points": 93,
     "date": "2026-12-02"
    }
   ],
@@ -42387,7 +42587,7 @@
     "where": "r/arduino",
     "url": "https://www.reddit.com/r/arduino/comments/1y9mok6/",
     "title": "Micro servo robot arm",
-    "points": 71,
+    "points": 82,
     "date": "2026-11-30"
    }
   ],
@@ -42407,7 +42607,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1yaeq3c/",
     "title": "I made a STICKMAN DECATHLON on esp32 s31 mosacio",
-    "points": 17,
+    "points": 23,
     "date": "2026-12-01"
    }
   ],
@@ -42417,7 +42617,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1ya6go0/",
     "title": "Custom wake word & Keyword spotting on esp32-s3",
-    "points": 24,
+    "points": 42,
     "date": "2026-12-01"
    }
   ],
@@ -42427,7 +42627,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1ya6go0/",
     "title": "Custom wake word & Keyword spotting on esp32-s3",
-    "points": 24,
+    "points": 42,
     "date": "2026-12-01"
    }
   ],
@@ -42437,7 +42637,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1ya53hs/",
     "title": "Made an ESP32 tachometer & telemetry logger for my Mercedes-Benz W123 250",
-    "points": 15,
+    "points": 26,
     "date": "2026-12-01"
    }
   ],
@@ -42447,7 +42647,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1ya53hs/",
     "title": "Made an ESP32 tachometer & telemetry logger for my Mercedes-Benz W123 250",
-    "points": 15,
+    "points": 26,
     "date": "2026-12-01"
    }
   ],
@@ -42507,7 +42707,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y6mrnt/",
     "title": "Solar ESP32 + LoRa board",
-    "points": 48,
+    "points": 52,
     "date": "2026-11-27"
    }
   ],
@@ -42517,7 +42717,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y6jagi/",
     "title": "Made a gameloader/bootloader for my game boyish device with a bunch of games",
-    "points": 18,
+    "points": 20,
     "date": "2026-11-27"
    }
   ],
@@ -42547,7 +42747,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y5v73v/",
     "title": "I turned an ESP32-S3 Cardputer into a FIDO2 + OpenPGP security key with on-screen approval (open source)",
-    "points": 16,
+    "points": 21,
     "date": "2026-11-26"
    }
   ],
@@ -42557,7 +42757,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y5dhqm/",
     "title": "My ESP32 project works on breadboard but fails on prototype PCB. The ESP32 runs fine when removed from the PCB but does not work when it is installed in the rest of the circuit. Post has full details along with GitHub repo link containing code and schematic.",
-    "points": 57,
+    "points": 70,
     "date": "2026-11-25"
    }
   ],
@@ -42567,7 +42767,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y5cykr/",
     "title": "Battery alarm clock on the ESP32-S3-RLCD-4.2: deep sleep between minutes, and a reflective panel that kept freezing",
-    "points": 20,
+    "points": 32,
     "date": "2026-11-25"
    }
   ],
@@ -42577,7 +42777,7 @@
     "where": "r/esp32",
     "url": "https://www.reddit.com/r/esp32/comments/1y57m1p/",
     "title": "I designed a decent, inexpensive RF detection gadget 🔍📡",
-    "points": 55,
+    "points": 59,
     "date": "2026-11-25"
    }
   ],
@@ -42687,7 +42887,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y9ts2k/",
     "title": "WyrmRSS free, self-hosted RSS reader adds multi-account support",
-    "points": 23,
+    "points": 27,
     "date": "2026-12-01"
    }
   ],
@@ -42707,7 +42907,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y99vgi/",
     "title": "[ Removed by moderator ]",
-    "points": 43,
+    "points": 44,
     "date": "2026-11-30"
    }
   ],
@@ -42717,7 +42917,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y98fe0/",
     "title": "[ Removed by moderator ]",
-    "points": 68,
+    "points": 73,
     "date": "2026-11-30"
    }
   ],
@@ -42757,7 +42957,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y6tfn0/",
     "title": "Sharing a couple of cockpit plugins I built for managing home server",
-    "points": 16,
+    "points": 19,
     "date": "2026-11-27"
    }
   ],
@@ -42767,7 +42967,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y6tfn0/",
     "title": "Sharing a couple of cockpit plugins I built for managing home server",
-    "points": 16,
+    "points": 19,
     "date": "2026-11-27"
    }
   ],
@@ -42777,7 +42977,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y6lguq/",
     "title": "LORE: a self-hostable reader that turns your own eBooks into a knowledge graph and answers questions about them. Every sentence is cited, with no spoilers past your chapter.",
-    "points": 401,
+    "points": 528,
     "date": "2026-11-27"
    }
   ],
@@ -42787,7 +42987,7 @@
     "where": "r/selfhosted",
     "url": "https://www.reddit.com/r/selfhosted/comments/1y6cwon/",
     "title": "[ Removed by moderator ]",
-    "points": 150,
+    "points": 176,
     "date": "2026-11-26"
    }
   ],
@@ -42885,7 +43085,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yadfdp/",
     "title": "Fazelib: Cozy, editorial desktop library, Z-Library & Anna's Archive companion, plus a streamlined e-book reader built in Rust (Tauri v2)",
-    "points": 40,
+    "points": 127,
     "date": "2026-12-01"
    }
   ],
@@ -42895,7 +43095,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yadfdp/",
     "title": "Fazelib: Cozy, editorial desktop library, Z-Library & Anna's Archive companion, plus a streamlined e-book reader built in Rust (Tauri v2)",
-    "points": 40,
+    "points": 127,
     "date": "2026-12-01"
    }
   ],
@@ -42905,7 +43105,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yadfdp/",
     "title": "Fazelib: Cozy, editorial desktop library, Z-Library & Anna's Archive companion, plus a streamlined e-book reader built in Rust (Tauri v2)",
-    "points": 40,
+    "points": 127,
     "date": "2026-12-01"
    }
   ],
@@ -42915,7 +43115,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ya428i/",
     "title": "PearUI - The best of Mac, Linux and Windows, on your Windows PC.",
-    "points": 45,
+    "points": 67,
     "date": "2026-12-01"
    }
   ],
@@ -42925,7 +43125,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ya412m/",
     "title": "mimi-brain4-paper: a compact learning agent in C that keeps learning after deployment, with every experiment's pass/fail rule committed before it ran",
-    "points": 42,
+    "points": 45,
     "date": "2026-12-01"
    }
   ],
@@ -42935,7 +43135,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ya3vv8/",
     "title": "I rebuilt VS Code in Rust: same editor, same extensions, a quarter of the memory",
-    "points": 100,
+    "points": 179,
     "date": "2026-12-01"
    }
   ],
@@ -42945,7 +43145,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ya0l1s/",
     "title": "Pineapple Cloud (Self-hosted iCloud Alternative)",
-    "points": 29,
+    "points": 62,
     "date": "2026-12-01"
    }
   ],
@@ -42955,7 +43155,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1y9tc9b/",
     "title": "I made a simple app to cast videos from my PC to the TV (free, open source)",
-    "points": 17,
+    "points": 18,
     "date": "2026-12-01"
    }
   ],
@@ -42985,7 +43185,7 @@
     "where": "r/coolgithubprojects",
     "url": "https://www.reddit.com/r/coolgithubprojects/comments/1y9d66h/",
     "title": "[Markdown] Awesome Open Source SaaS Boilerplates: 30 free starters for SaaS, web, mobile and browser extensions",
-    "points": 23,
+    "points": 22,
     "date": "2026-11-30"
    }
   ],
@@ -43315,6 +43515,978 @@
     "title": "Every wordle ever at the same time",
     "points": 202,
     "date": "2026-11-28"
+   }
+  ],
+  "welcome-to-the-sunny-side/misa77": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50742379",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "points": 276,
+    "date": "2026-12-03"
+   }
+  ],
+  "giovantenne/nixorium": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50746009",
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "points": 145,
+    "date": "2026-12-03"
+   }
+  ],
+  "someben/dungeon-bang": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50706875",
+    "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+    "points": 125,
+    "date": "2026-11-30"
+   }
+  ],
+  "hyscaler/HyScribe": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50744619",
+    "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+    "points": 92,
+    "date": "2026-12-03"
+   }
+  ],
+  "adriantips/boltossource": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50741720",
+    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "points": 52,
+    "date": "2026-12-03"
+   }
+  ],
+  "dellarb/registreasy": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50740889",
+    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+    "points": 51,
+    "date": "2026-12-03"
+   }
+  ],
+  "parterburn/even-more-gestures": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50747906",
+    "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+    "points": 25,
+    "date": "2026-12-03"
+   }
+  ],
+  "weavon/weavon": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50762625",
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "points": 23,
+    "date": "2026-12-04"
+   }
+  ],
+  "hiAndrewQuinn/fork-point": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50704833",
+    "title": "Show HN: Fork-point – Practice a language by rewinding to your first mistake",
+    "points": 23,
+    "date": "2026-11-30"
+   }
+  ],
+  "MiniMax-AI/MiniMax-M4": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50747624",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "points": 551,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc2g8q/",
+    "title": "MiniMax M4 (API only, weights not yet released but expected soon)",
+    "points": 43,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybw0le/",
+    "title": "MiniMax M4 Benchmarks",
+    "points": 162,
+    "date": "2026-12-03"
+   }
+  ],
+  "pihedy/laravel-cobol": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50748433",
+    "title": "Laravel for COBOL",
+    "points": 468,
+    "date": "2026-12-03"
+   }
+  ],
+  "laravel/go": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50733083",
+    "title": "Laravel Go",
+    "points": 300,
+    "date": "2026-12-02"
+   }
+  ],
+  "NebuSec/ArtexPot": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50752625",
+    "title": "Honeypots that hack the hacking agent back",
+    "points": 141,
+    "date": "2026-12-03"
+   }
+  ],
+  "memtest86plus/memtest86plus": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50756380",
+    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "points": 139,
+    "date": "2026-12-04"
+   }
+  ],
+  "finiteloop/truss": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50733838",
+    "title": "Truss: A programming language optimized for agent-written software",
+    "points": 130,
+    "date": "2026-12-02"
+   }
+  ],
+  "jordond/dfdu": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50715922",
+    "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
+    "points": 114,
+    "date": "2026-12-01"
+   }
+  ],
+  "joshuadam/chess-visualization": [
+   {
+    "source": "reddit",
+    "where": "r/creativecoding",
+    "url": "https://www.reddit.com/r/creativecoding/comments/1ybszjn/",
+    "title": "Visualizing the landscape of chess openings",
+    "points": 73,
+    "date": "2026-12-03"
+   },
+   {
+    "source": "reddit",
+    "where": "r/dataisbeautiful",
+    "url": "https://www.reddit.com/r/dataisbeautiful/comments/1ybrljx/",
+    "title": "[OC] Visualizing the landscape of chess openings",
+    "points": 26,
+    "date": "2026-12-03"
+   }
+  ],
+  "xms0g/vkTracer": [
+   {
+    "source": "reddit",
+    "where": "r/GraphicsProgramming",
+    "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yb2ar0/",
+    "title": "Vulkan Path Tracer from scratch",
+    "points": 32,
+    "date": "2026-12-02"
+   }
+  ],
+  "2600th/Kinema": [
+   {
+    "source": "reddit",
+    "where": "r/threejs",
+    "url": "https://www.reddit.com/r/threejs/comments/1ybszfv/",
+    "title": "Kinema: an open-source 3D platformer kit on three.js WebGPU + Rapier",
+    "points": 19,
+    "date": "2026-12-03"
+   }
+  ],
+  "seedds/nxnative": [
+   {
+    "source": "reddit",
+    "where": "r/emulation",
+    "url": "https://www.reddit.com/r/emulation/comments/1y5w5i1/",
+    "title": "NxNative turned into Free + Open Source Application + Library",
+    "points": 44,
+    "date": "2026-11-26"
+   }
+  ],
+  "Tyrus707/docked": [
+   {
+    "source": "reddit",
+    "where": "r/emulation",
+    "url": "https://www.reddit.com/r/emulation/comments/1y5w5i1/",
+    "title": "NxNative turned into Free + Open Source Application + Library",
+    "points": 44,
+    "date": "2026-11-26"
+   }
+  ],
+  "gbdk-2020/gbdk-2020": [
+   {
+    "source": "reddit",
+    "where": "r/retrogamedev",
+    "url": "https://www.reddit.com/r/retrogamedev/comments/1y52y2v/",
+    "title": "GBDK-2020 Devkit release 4.6.0 is out - GameBoy/GG/SMS/NES/MegaDuck",
+    "points": 15,
+    "date": "2026-11-25"
+   }
+  ],
+  "Tellurio-AI/afnio": [
+   {
+    "source": "reddit",
+    "where": "r/MachineLearning",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1ybyb53/",
+    "title": "Train the context, not the weights: optimizing only an agent's harness matched RL fine-tuning (Nemotron 3.5 Super, AutomationBench) [R]",
+    "points": 39,
+    "date": "2026-12-03"
+   }
+  ],
+  "JetBrains-Hardware/llama.cpp": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycjotu/",
+    "title": "Jetbrains claim to be able to fit more in vram so you can do more with your local model",
+    "points": 34,
+    "date": "2026-12-04"
+   }
+  ],
+  "heterodoxin/apostate": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yceon8/",
+    "title": "Apostate, an abliteration engine.",
+    "points": 34,
+    "date": "2026-12-04"
+   }
+  ],
+  "OpenSenseNova/SenseNova-RoboRSI": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc0xau/",
+    "title": "Local Qwen3.8-27B fine-tune plays multi-turn Tic-Tac-Toe with two robot arms against an arm across the table",
+    "points": 39,
+    "date": "2026-12-03"
+   }
+  ],
+  "cortexist/little": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yby6ch/",
+    "title": "Little Language Model for 1998 Pentium MMX PC",
+    "points": 166,
+    "date": "2026-12-03"
+   }
+  ],
+  "solvingSteve/LUMEN": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yby0qn/",
+    "title": "I know Kung-fu? Introducing LUMEN: Plug & Play Intelligence for any LLM",
+    "points": 36,
+    "date": "2026-12-03"
+   }
+  ],
+  "mchowy-troll/retransmit": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybvuw7/",
+    "title": "retrANSMIT: Lossless BF16 weight compression for llama.cpp, around 30% less VRAM for model weights",
+    "points": 18,
+    "date": "2026-12-03"
+   }
+  ],
+  "ernie-research/Beers": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybsu23/",
+    "title": "ernie-research/Beers-SFT · Hugging Face",
+    "points": 32,
+    "date": "2026-12-03"
+   }
+  ],
+  "loom-fun/loom-bench": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb99cu/",
+    "title": "I kept optimizing Inkling-2-Mini in Loom on Strix Halo: up to 100+ tok/s with lossless spec decoding, ~8x 32k prefill vs llama.cpp, and benchmarks out to 200k",
+    "points": 30,
+    "date": "2026-12-02"
+   }
+  ],
+  "Flova/vNULL-rs": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb92ny/",
+    "title": "vNULL-rs: We only care about speed!",
+    "points": 91,
+    "date": "2026-12-02"
+   }
+  ],
+  "pytest-dev/pytest": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb9117/",
+    "title": "We post-trained Inkling 2 mini to run Hermes agent locally with 38% fewer output tokens",
+    "points": 34,
+    "date": "2026-12-02"
+   }
+  ],
+  "UkisAI/Swift-Inkling-2-Mini-evals": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb7r6w/",
+    "title": "UkisAI Swift Inkling 2 Mini / -58.6% thinking, x2.4 speed / \"max\" reasoning effort accuracy with less tokens than default",
+    "points": 211,
+    "date": "2026-12-02"
+   }
+  ],
+  "QwenLM/FlashQLA": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaz96j/",
+    "title": "Possible mention of Qwen4-120B",
+    "points": 89,
+    "date": "2026-12-02"
+   }
+  ],
+  "InternLM/Sage-Interaction": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaxwgl/",
+    "title": "internlm/Sage-Interaction · Hugging Face",
+    "points": 23,
+    "date": "2026-12-02"
+   }
+  ],
+  "inferometer/inferometer": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaxnhf/",
+    "title": "Inferometer: a crowd-sourced inference engine benchmark DB",
+    "points": 18,
+    "date": "2026-12-02"
+   }
+  ],
+  "NandhaKishorM/sthiti": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yasyak/",
+    "title": "Qwen3.8-27B that learns without fine-tuning",
+    "points": 482,
+    "date": "2026-12-02"
+   }
+  ],
+  "ikawrakow/ik": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya9af9/",
+    "title": "IQ4_NT and IQ3_NT (nibble-trellis quants) in ik_llama.cpp",
+    "points": 15,
+    "date": "2026-12-01"
+   }
+  ],
+  "turbo-tan/tqllm": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y92eat/",
+    "title": "tqLLM - Fast C++ LLM inference engine for NVIDIA GPUs (CUDA) and Apple Silicon (Metal): Qwen, Inkling-2-Mini, MiniMax and GLM with TurboQuant weights, exact speculative decoding and an OpenAI-compatible server",
+    "points": 35,
+    "date": "2026-11-30"
+   }
+  ],
+  "warpfront/hipfire": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8wx8f/",
+    "title": "Testing Hipfire with Qwen3.8-27B on an RX 7900 XT 20GB",
+    "points": 27,
+    "date": "2026-11-30"
+   }
+  ],
+  "insurance-panda/us-auto-insurance-data": [
+   {
+    "source": "reddit",
+    "where": "r/dataisbeautiful",
+    "url": "https://www.reddit.com/r/dataisbeautiful/comments/1ybzmab/",
+    "title": "[OC] The minimum bodily injury liability insurance each U.S. state requires drivers to carry in 2026",
+    "points": 50,
+    "date": "2026-12-03"
+   }
+  ],
+  "psy0rz/hexplorer": [
+   {
+    "source": "reddit",
+    "where": "r/gis",
+    "url": "https://www.reddit.com/r/gis/comments/1yb908u/",
+    "title": "I've created GPS tracker for IOS that uses Ubers H3 system",
+    "points": 54,
+    "date": "2026-12-02"
+   }
+  ],
+  "not-that-necrohardware/f4ba97ad16aac11cc330e83a43a9b4d8": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1yba2gc/",
+    "title": "Reversing SanDisk/Pliant Lightning SAS SSD firmware: a hidden SEND DIAGNOSTIC unlock that recovers \"Medium format corrupted\" drives",
+    "points": 96,
+    "date": "2026-12-02"
+   }
+  ],
+  "daqwankoenig/nikon-coolpix-research": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1yb0ni9/",
+    "title": "Open reverse engineering research into Nikon COOLPIX cameras",
+    "points": 28,
+    "date": "2026-12-02"
+   }
+  ],
+  "pauljoohyunkim/penux": [
+   {
+    "source": "reddit",
+    "where": "r/osdev",
+    "url": "https://www.reddit.com/r/osdev/comments/1ybdngn/",
+    "title": "Basic OS, but with my own compiler",
+    "points": 28,
+    "date": "2026-12-02"
+   }
+  ],
+  "pauljoohyunkim/pp": [
+   {
+    "source": "reddit",
+    "where": "r/osdev",
+    "url": "https://www.reddit.com/r/osdev/comments/1ybdngn/",
+    "title": "Basic OS, but with my own compiler",
+    "points": 28,
+    "date": "2026-12-02"
+   }
+  ],
+  "gorciu-official/Utopia": [
+   {
+    "source": "reddit",
+    "where": "r/osdev",
+    "url": "https://www.reddit.com/r/osdev/comments/1yaz6i2/",
+    "title": "guys my kernel runs doom!",
+    "points": 19,
+    "date": "2026-12-02"
+   }
+  ],
+  "nicoburniske/blit": [
+   {
+    "source": "reddit",
+    "where": "r/rust",
+    "url": "https://www.reddit.com/r/rust/comments/1ybwdfp/",
+    "title": "blit: immediate (yet deferred) mode UI",
+    "points": 76,
+    "date": "2026-12-03"
+   }
+  ],
+  "mrktsm/paintaround.com": [
+   {
+    "source": "reddit",
+    "where": "r/webdev",
+    "url": "https://www.reddit.com/r/webdev/comments/1y86bho/",
+    "title": "I made a website where you can draw on real places around the world and discover what others left behind",
+    "points": 96,
+    "date": "2026-11-29"
+   }
+  ],
+  "SuddenDev/TenonCMS": [
+   {
+    "source": "reddit",
+    "where": "r/webdev",
+    "url": "https://www.reddit.com/r/webdev/comments/1y7qpcm/",
+    "title": "[Showoff Saturday] TenonCMS - A monolithic headless CMS",
+    "points": 19,
+    "date": "2026-11-28"
+   }
+  ],
+  "Blacksheep909/Domino-ESP32-Quadruped": [
+   {
+    "source": "reddit",
+    "where": "r/arduino",
+    "url": "https://www.reddit.com/r/arduino/comments/1ybq90h/",
+    "title": "My ESP32 robot dog can tilt without moving its feet",
+    "points": 225,
+    "date": "2026-12-03"
+   }
+  ],
+  "Haldemann-Engineering/i2c": [
+   {
+    "source": "reddit",
+    "where": "r/arduino",
+    "url": "https://www.reddit.com/r/arduino/comments/1yb031b/",
+    "title": "I made a pocket-sized, open-source I²C diagnostic tool (ESP32) for the classic \"why won't my sensor or OLED show up?\" problem :)",
+    "points": 268,
+    "date": "2026-12-02"
+   }
+  ],
+  "Haldemann-Engineering/i2c_doctor_firmware": [
+   {
+    "source": "reddit",
+    "where": "r/arduino",
+    "url": "https://www.reddit.com/r/arduino/comments/1yb031b/",
+    "title": "I made a pocket-sized, open-source I²C diagnostic tool (ESP32) for the classic \"why won't my sensor or OLED show up?\" problem :)",
+    "points": 268,
+    "date": "2026-12-02"
+   }
+  ],
+  "NextBuilder/Halo": [
+   {
+    "source": "reddit",
+    "where": "r/arduino",
+    "url": "https://www.reddit.com/r/arduino/comments/1yatg3y/",
+    "title": "Halo — A Modern, Open-Source Desk Lamp for Your Cozy Moments",
+    "points": 49,
+    "date": "2026-12-02"
+   },
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yatehy/",
+    "title": "Halo — A Modern, Open-Source Desk Lamp for Your Cozy Moments",
+    "points": 81,
+    "date": "2026-12-02"
+   }
+  ],
+  "TheNuanceProject/WireTrace": [
+   {
+    "source": "reddit",
+    "where": "r/arduino",
+    "url": "https://www.reddit.com/r/arduino/comments/1y6ktzf/",
+    "title": "WireTrace 2.2: the serial monitor I posted here at 1.0, seven months and a lot of Reddit suggestions later",
+    "points": 15,
+    "date": "2026-11-27"
+   }
+  ],
+  "Opentronika/ESP32-Water-Feeder": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1ybjc22/",
+    "title": "I built an automatic water dispenser using Home Assistant and a $10 water jug pump",
+    "points": 24,
+    "date": "2026-12-03"
+   }
+  ],
+  "mmm1712/Local_AI_esp32": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yb7okm/",
+    "title": "I Ran My 30M Parameter Model locally on an ESP32 at 1.12 Tokens/s (8 MB Flash, 8 MB PSRAM)",
+    "points": 206,
+    "date": "2026-12-02"
+   }
+  ],
+  "layogtima/spacecrud": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yaxn78/",
+    "title": "Update: I made a wrist-synth! (get the firmware and mod it)",
+    "points": 71,
+    "date": "2026-12-02"
+   }
+  ],
+  "codewitch-honey-crisis/clubhouse": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yawwsb/",
+    "title": "a tiny webserver on an ESP-01",
+    "points": 24,
+    "date": "2026-12-02"
+   }
+  ],
+  "codewitch-honey-crisis/clubhouse_www": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yawwsb/",
+    "title": "a tiny webserver on an ESP-01",
+    "points": 24,
+    "date": "2026-12-02"
+   }
+  ],
+  "codewitch-honey-crisis/clasp": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yawwsb/",
+    "title": "a tiny webserver on an ESP-01",
+    "points": 24,
+    "date": "2026-12-02"
+   }
+  ],
+  "codewitch-honey-crisis/htcw_buffers": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yawwsb/",
+    "title": "a tiny webserver on an ESP-01",
+    "points": 24,
+    "date": "2026-12-02"
+   }
+  ],
+  "codewitch-honey-crisis/gfx": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yawwsb/",
+    "title": "a tiny webserver on an ESP-01",
+    "points": 24,
+    "date": "2026-12-02"
+   }
+  ],
+  "limengdu/xiao-esp32c5-labs": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1yash76/",
+    "title": "Streaming 5 GHz camera video with an ESP32-P4 screen and ESP32-C5",
+    "points": 22,
+    "date": "2026-12-02"
+   }
+  ],
+  "microtun/microtun-boot": [
+   {
+    "source": "reddit",
+    "where": "r/esp32",
+    "url": "https://www.reddit.com/r/esp32/comments/1y568zl/",
+    "title": "I wrote a secure-boot bootloader for the ESP32-C3/C5/C6 SuperMini",
+    "points": 15,
+    "date": "2026-11-25"
+   }
+  ],
+  "unslothai/unsloth": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1ycqicc/",
+    "title": "[ Removed by moderator ]",
+    "points": 255,
+    "date": "2026-12-04"
+   }
+  ],
+  "AurionMail/docs": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1ybqpxd/",
+    "title": "[ Removed by moderator ]",
+    "points": 17,
+    "date": "2026-12-03"
+   }
+  ],
+  "smiei/lockstep": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1ybg54g/",
+    "title": "Lockstep – a self-hosted Pokémon Nuzlocke / SoulLink tracker (Docker, Pinokio, Windows)",
+    "points": 59,
+    "date": "2026-12-03"
+   }
+  ],
+  "escomputers/freepbx-docker": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yb4ofa/",
+    "title": "Self-host your own phone system with FreePBX 17, Asterisk 22 LTS and Docker Compose",
+    "points": 91,
+    "date": "2026-12-02"
+   }
+  ],
+  "doen1el/calibre-web-companion": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaxh5z/",
+    "title": "📚 Calibre Web Companion is now on the App Store (iPhone & iPad)",
+    "points": 28,
+    "date": "2026-12-02"
+   }
+  ],
+  "SunshineStream/Sunshine": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaw0wc/",
+    "title": "I can now stream my gaming PC in a browser window via Sunshine / Moonlight with port 443, which works everywhere",
+    "points": 293,
+    "date": "2026-12-02"
+   }
+  ],
+  "MrCreativ3001/moonlight-web-stream": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaw0wc/",
+    "title": "I can now stream my gaming PC in a browser window via Sunshine / Moonlight with port 443, which works everywhere",
+    "points": 293,
+    "date": "2026-12-02"
+   }
+  ],
+  "NginxProxyManager/nginx-proxy-manager": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaw0wc/",
+    "title": "I can now stream my gaming PC in a browser window via Sunshine / Moonlight with port 443, which works everywhere",
+    "points": 293,
+    "date": "2026-12-02"
+   }
+  ],
+  "cioraneanu/firefly-pico": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaskga/",
+    "title": "[ Removed by moderator ]",
+    "points": 25,
+    "date": "2026-12-02"
+   }
+  ],
+  "firefly-iii/firefly-iii": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yaskga/",
+    "title": "[ Removed by moderator ]",
+    "points": 25,
+    "date": "2026-12-02"
+   }
+  ],
+  "zellux/curioflow-web": [
+   {
+    "source": "reddit",
+    "where": "r/selfhosted",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1yapmy9/",
+    "title": "Curioflow: self-hosted read-it-later and RSS app with Web, iOS, Chrome, and native Kindle clients",
+    "points": 20,
+    "date": "2026-12-02"
+   }
+  ],
+  "yahyaraissouni/text-to-handwritten-notes-skill": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ycldsv/",
+    "title": "I built a realistic handwriting generation skill for Codex that doesn't turn your handwriting into a font",
+    "points": 15,
+    "date": "2026-12-04"
+   }
+  ],
+  "05half/Hand-crafted-Homework.skill": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ycldsv/",
+    "title": "I built a realistic handwriting generation skill for Codex that doesn't turn your handwriting into a font",
+    "points": 15,
+    "date": "2026-12-04"
+   }
+  ],
+  "valleysonata/noted": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ycldsv/",
+    "title": "I built a realistic handwriting generation skill for Codex that doesn't turn your handwriting into a font",
+    "points": 15,
+    "date": "2026-12-04"
+   }
+  ],
+  "Rikarin/cathode": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yc8533/",
+    "title": "Cathode: a free, open-source amp sim and multi-effects rig",
+    "points": 26,
+    "date": "2026-12-03"
+   }
+  ],
+  "eduardmihaila/iphone-sync": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ybs6ue/",
+    "title": "iPhone Sync – free, open-source tool to import iPhone photos/videos to Windows without duplicates (42 GB in 22 min)",
+    "points": 61,
+    "date": "2026-12-03"
+   }
+  ],
+  "Belligerently/hematite": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1ybbwsu/",
+    "title": "Hematite: an open-source, Linux-first Xbox One runtime in Rust (pre-alpha, no graphics yet)",
+    "points": 35,
+    "date": "2026-12-02"
+   }
+  ],
+  "Asymptote-Labs/agent-beacon": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yb7eos/",
+    "title": "Beacon: Self-improving memory for coding agents",
+    "points": 199,
+    "date": "2026-12-02"
+   }
+  ],
+  "mikelgmh/BunDeck": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yb2j5b/",
+    "title": "BunDeck - Open source StreamDeck alternative (but compatible!)",
+    "points": 34,
+    "date": "2026-12-02"
+   }
+  ],
+  "Rajendra0309/morphdrop-android": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yaxabp/",
+    "title": "MorphDrop v2.0.0 — I completely redesigned my open-source offline Android file converter (42 tools, no ads, no cloud)",
+    "points": 30,
+    "date": "2026-12-02"
+   }
+  ],
+  "mxhm11cr/WSM": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yaujep/",
+    "title": "Running MacOS apps on Windows",
+    "points": 51,
+    "date": "2026-12-02"
+   }
+  ],
+  "ValveSoftware/gamescope": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "games-on-whales/wolf": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "games-on-whales/inputtino": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "SYSTRAN/faster-whisper": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "citizenjc/couchdogs": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "citizenjc/couchdogs-store": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yai1yp/",
+    "title": "Couchdogs: a Shield / Fire TV replacement that runs in Docker on your home server, and streams it all to every other screen",
+    "points": 29,
+    "date": "2026-12-01"
+   }
+  ],
+  "shadesofdeath/ShadeTube": [
+   {
+    "source": "reddit",
+    "where": "r/coolgithubprojects",
+    "url": "https://www.reddit.com/r/coolgithubprojects/comments/1yac471/",
+    "title": "ShadeTube – A lightweight, open-source Spotify alternative for Windows that doesn't require Premium",
+    "points": 46,
+    "date": "2026-12-01"
    }
   ]
  }
