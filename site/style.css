@@ -39,7 +39,7 @@ h1 { font: 600 var(--t-lg)/1.2 var(--mono); letter-spacing: -.01em; margin: 0; }
 .tagline { margin: 0; color: var(--muted); font-size: var(--t-sm); }
 .tabs { display: flex; gap: var(--s1); order: 3; flex-basis: 100%; }
 @media (min-width: 900px) { .tabs { order: 0; flex-basis: auto; margin-left: auto; } }
-.tabs a { font: 500 var(--t-sm)/1 var(--mono); padding: var(--s2) var(--s3); border-radius: var(--radius); border: var(--border); color: var(--muted); text-decoration: none; }
+.tabs a { white-space: nowrap; font: 500 var(--t-sm)/1 var(--mono); padding: var(--s2) var(--s3); border-radius: var(--radius); border: var(--border); color: var(--muted); text-decoration: none; }
 .tabs a:hover { color: var(--ink); border-color: var(--muted); }
 .tabs a[aria-current="page"] { color: var(--ink); border-color: var(--ink); }
 
@@ -134,9 +134,11 @@ select { padding: var(--s2); min-height: 40px; }
 .name .owner { color: var(--muted); font-weight: 400; }
 .desc { margin: 0; font-size: var(--t-sm); line-height: 1.5; color: var(--muted);
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.row { display: flex; gap: var(--s3); align-items: center; font: var(--t-xs)/1 var(--mono); color: var(--muted); flex-wrap: wrap; margin-top: auto; }
+.row { display: flex; gap: var(--s2); align-items: flex-end; font: var(--t-xs)/1 var(--mono); color: var(--muted); margin-top: auto; }
+/* facts wrap on their own; the bookmark always sits bottom-right */
+.facts { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); align-items: center; min-width: 0; flex: 1; }
 .tag { padding: var(--s1) var(--s2); border: var(--border); border-radius: var(--radius); }
-.fav { margin-left: auto; display: grid; place-items: center; width: 32px; height: 32px; background: none; border: 1px solid transparent;
+.fav { flex: none; display: grid; place-items: center; width: 32px; height: 32px; background: none; border: 1px solid transparent;
   border-radius: var(--radius); color: var(--muted); cursor: pointer; }
 .fav:hover { border-color: var(--rule); color: var(--ink); }
 .fav svg { width: 16px; height: 16px; }

@@ -61,13 +61,15 @@ function card(r) {
     ${thumb(r)}
     <div class="body">
       <p class="name"><span class="owner">${esc(owner)}/</span>${esc(name)}</p>
-      <p class="desc">${esc(r.note || r.technique || r.description || '')}</p>
+      <p class="desc">${esc((r.note || r.technique || r.description || '').replace(/^Why:\s*/i, ''))}</p>
       <div class="row">
+        <div class="facts">
         ${rankHere ? `<span class="tag">#${rankHere}</span>` : ''}
         ${r.stub && !r.stars ? '<span>details pending</span>' : `<span>${fmtStars(r.stars)} ${r.stars === 1 ? 'star' : 'stars'}</span>`}
         ${r.language && r.language !== 'unknown' ? `<span>${esc(r.language)}</span>` : ''}
         ${t.rising ? `<span class="tag" title="${esc(t.recent.map((b) => b.where).join(', '))}">talked about</span>` : ''}
         ${r.list ? '<span class="tag">link list</span>' : ''}
+        </div>
         <button class="fav" type="button" data-fav="${esc(r.repo)}" aria-pressed="${favs.has(r.repo)}" aria-label="Save ${esc(r.repo)}">${BOOKMARK}</button>
       </div>
     </div>

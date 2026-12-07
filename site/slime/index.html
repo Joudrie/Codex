@@ -8,8 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Slime Sculpture">
 <meta property="og:description" content="Slime mold that grows glowing veins across a 3D model. Upload your own, change the colour, plant spores.">
-<meta property="og:url" content="https://seanjoudrie.github.io/Codex/slime/">
-<meta property="og:image" content="https://seanjoudrie.github.io/Codex/slime/og.png">
+<meta property="og:url" content="https://joudrie.github.io/Codex/slime/">
+<meta property="og:image" content="https://joudrie.github.io/Codex/slime/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>Slime Sculpture</title>
@@ -39,6 +39,8 @@
     border: 1px dashed var(--slime); border-radius: var(--radius); color: var(--ink); font: 500 14px var(--mono); background: rgb(13 15 18 / .7); }
 
   .label { position: absolute; left: var(--s4); top: var(--s4); display: grid; gap: var(--s1); pointer-events: none; }
+  .label .back { pointer-events: auto; justify-self: start; font: 500 12px/1.5 var(--mono); color: var(--muted); text-decoration: none; }
+  .label .back:hover { color: var(--ink); }
   .label h1 { margin: 0; font: 600 18px/1.2 var(--mono); letter-spacing: -.01em; }
   .label .species { margin: 0; font: italic 400 13px/1.4 var(--sans); color: var(--muted); }
   .readout { position: absolute; left: var(--s4); bottom: var(--s4); right: var(--s4); display: flex; flex-wrap: wrap; gap: var(--s1) var(--s4);
@@ -99,6 +101,7 @@
   <section class="stage" id="stage" aria-label="Slime simulation">
     <canvas id="view"></canvas>
     <div class="label">
+      <a class="back" href="../">Codex</a>
       <h1>Slime Sculpture</h1>
       <p class="species">Physarum polycephalum, grown on a 3D surface</p>
     </div>
@@ -155,7 +158,7 @@
 
     <div class="credits">
       <span>Agent model after Jeff Jones (2010), as implemented flat in <a href="https://github.com/nicoptere/physarum" target="_blank" rel="noopener">nicoptere/physarum</a>, rewritten here to run across a mesh.</span>
-      <span>Rendering: <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>. Found via <a href="https://seanjoudrie.github.io/Codex/" target="_blank" rel="noopener">Codex</a>.</span>
+      <span>Rendering: <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>. Found via <a href="https://joudrie.github.io/Codex/" target="_blank" rel="noopener">Codex</a>.</span>
     </div>
   </aside>
 </div>

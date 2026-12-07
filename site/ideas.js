@@ -645,7 +645,7 @@ function generate(seed = Math.floor(Math.random() * 1e9)) {
 function promptOf(idea) {
   const i = ideas.indexOf(idea), e = ideas.slice(0, i + 1).reduce((acc, x, k) => [...acc, evaluate(x, k, acc.map((a) => a.title))], []).at(-1);
   return [
-    'Help me build this idea, using references from my Codex archive (https://seanjoudrie.github.io/Codex/).', '',
+    'Help me build this idea, using references from my Codex archive (https://joudrie.github.io/Codex/).', '',
     `${e.title}. ${e.summary}`, '',
     `Why it's different: ${e.why}`,
     `Score: ${e.score.overall}/10 (${e.score.cmp.verdict}). Closest existing product: ${e.score.cmp.comp.name}.`, '',
