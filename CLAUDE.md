@@ -1,7 +1,7 @@
 # Codex
 
 A personal, self-refreshing visual archive of GitHub repos worth learning from.
-Live site: https://seanjoudrie.github.io/Codex/
+Live site: https://joudrie.github.io/Codex/
 
 ## When the user describes an idea
 
@@ -53,6 +53,13 @@ In money mode a proven model aimed at a named niche is allowed ("Proven model, n
 with no niche is not shown. Numbers come from `data/money.json`: typical price ranges per domain,
 audience willingness to pay and channels, and conversion rates per model. They are rough planning
 figures; keep the page's disclaimer, and update ranges when you learn real competitor prices.
+
+## Design
+
+For any UI work, here or in another project, follow `docs/DESIGN-PLAYBOOK.md`: the standard from
+`docs/vibe-coded-websites-report.md` plus the building blocks from the Design tooling, Interaction & UI
+and Motion tabs. Where a referenced skill disagrees with the playbook (e.g. taste-skill's hover lift),
+the playbook wins.
 
 ## Before anything launches
 

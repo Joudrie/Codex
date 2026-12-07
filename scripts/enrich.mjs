@@ -31,8 +31,11 @@ async function enrichOne(c) {
 
   const readme = (await gh(`/repos/${c.repo}/readme`, { accept: 'application/vnd.github.raw', raw: true })) ?? '';
   const seed = seedBy.get(c.repo.toLowerCase());
-  const stub = index.repos.find((r) => r.stub && r.repo.toLowerCase() === c.repo.toLowerCase());
-  if (stub) index.repos.splice(index.repos.indexOf(stub), 1);
+  // One entry per repo: a stub or an earlier entry is replaced in place, keeping its first_seen and
+  // screenshot. (Re-queued candidates used to be pushed again, which duplicated ~1,300 repos.)
+  const prev = index.repos.find((r) => r.repo.toLowerCase() === c.repo.toLowerCase());
+  if (prev) index.repos.splice(index.repos.indexOf(prev), 1);
+  const stub = prev;
   index.repos.push({
     repo: meta.full_name,
     url: meta.html_url,
@@ -49,7 +52,7 @@ async function enrichOne(c) {
     note: seed?.note ?? '',
     technique: seed?.technique ?? null, // scout-prompt seeds bring one; tag.mjs fills the rest
     readme_image: firstImage(readme, meta.full_name, meta.default_branch),
-    media: null,     // filled by capture.mjs
+    media: prev?.media ?? null,     // filled by capture.mjs
     sources: c.sources,
     list: isLinkCollection({ repo: meta.full_name, description: meta.description, topics: meta.topics }), // kept, ranked last
     archived: meta.archived || undefined,
