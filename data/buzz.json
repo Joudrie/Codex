@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "repos": {
   "arnegiacomo/fugleramme": [
    {
@@ -2104,6 +2104,22 @@
   "WilliamLiu-1997/Gaussian-Splat-Lite": [
    {
     "source": "reddit",
+    "where": "r/GraphicsProgramming",
+    "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yeq9w3/",
+    "title": "Bubble Portals: procedural splats, per-splat physics, and live portals between 3DGS scenes in Three.js",
+    "points": 62,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/threejs",
+    "url": "https://www.reddit.com/r/threejs/comments/1yeq74u/",
+    "title": "Bubble Portals: procedural splats, per-splat physics, and live portals between 3DGS scenes in Three.js",
+    "points": 237,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1x6lqm0/",
     "title": "Neural denoiser for Gaussian-Splat-Lite for Three.js",
@@ -2665,9 +2681,33 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yg0ct2/",
+    "title": "MoE streaming now on llama.cpp",
+    "points": 407,
+    "date": "2026-12-08"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9wha/",
+    "title": "CUDA: sparse flash attention decode for a q8_0 K/V cache by milescoviello · Pull Request #33682 · ggml-org/llama.cpp",
+    "points": 21,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf08lo/",
+    "title": "Pp & tg improvements - Pin host experts when MOE cache is enabled with -lm auto by gaugarg-nv · Pull Request #33612 · ggml-org/llama.cpp",
+    "points": 30,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/",
     "title": "[Release] Qwen4 35B A3B GSQ-RCO",
-    "points": 574,
+    "points": 992,
     "date": "2026-12-06"
    },
    {
@@ -2675,7 +2715,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydnqbp/",
     "title": "BasinKV for Qwen4: 256K Qwen4-35B-A3B on a 24 GB GPU",
-    "points": 17,
+    "points": 22,
     "date": "2026-12-05"
    },
    {
@@ -8693,9 +8733,17 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf6tqk/",
+    "title": "Anyone else feel like running local LLMs is akin to the reemergence of retrocomputing culture?",
+    "points": 165,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydmhk9/",
     "title": "I turned Qwen 4 35B into an interactive voice agent",
-    "points": 157,
+    "points": 171,
     "date": "2026-12-05"
    },
    {
@@ -8703,7 +8751,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydib83/",
     "title": "Don't use Strata quants for Qwen4, or at least the Compact one",
-    "points": 157,
+    "points": 159,
     "date": "2026-12-05"
    },
    {
@@ -10467,6 +10515,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yeicoi/",
+    "title": "Qwen4 35a3b on a 3090 w/ LlamAmpere: 323 TPS & 5000pp at 100k depth, 20% lower error than UD IQ4 XS, with 400k on-card ctx and automatic paged KV to 1M ctx, non-greedy decode",
+    "points": 40,
+    "date": "2026-12-06"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybj6bt/",
     "title": "New LlamAmpere: Inkling 2 Mini at 189 TPS @ 100K depth; 23% faster than Maya, with 98.0% Top-1; 27B at 121 TPS @ 100k ctx depth, with 98.2% Top-1, with support for looped 27b + QFN",
     "points": 21,
@@ -11115,7 +11171,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/",
     "title": "[Release] Qwen4 35B A3B GSQ-RCO",
-    "points": 574,
+    "points": 992,
     "date": "2026-12-06"
    },
    {
@@ -11149,7 +11205,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/",
     "title": "[Release] Qwen4 35B A3B GSQ-RCO",
-    "points": 574,
+    "points": 992,
     "date": "2026-12-06"
    },
    {
@@ -11871,7 +11927,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50676672",
     "title": "Farewell",
-    "points": 1181,
+    "points": 1182,
     "date": "2026-11-28"
    },
    {
@@ -13847,7 +13903,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50769342",
     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "points": 254,
+    "points": 266,
     "date": "2026-12-05"
    },
    {
@@ -13855,7 +13911,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50769076",
     "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-    "points": 97,
+    "points": 98,
     "date": "2026-12-05"
    },
    {
@@ -13863,7 +13919,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50637220",
     "title": "The matrix multiplication exponent is nine fourths [pdf]",
-    "points": 1079,
+    "points": 1082,
     "date": "2026-11-25"
    },
    {
@@ -13879,7 +13935,7 @@
     "where": "r/compsci",
     "url": "https://www.reddit.com/r/compsci/comments/1y53l7g/",
     "title": "Linear Programming is Strongly Polytime",
-    "points": 356,
+    "points": 398,
     "date": "2026-11-25"
    },
    {
@@ -15369,7 +15425,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydmhk9/",
     "title": "I turned Qwen 4 35B into an interactive voice agent",
-    "points": 157,
+    "points": 171,
     "date": "2026-12-05"
    },
    {
@@ -18827,6 +18883,14 @@
    {
     "source": "reddit",
     "where": "r/proceduralgeneration",
+    "url": "https://www.reddit.com/r/proceduralgeneration/comments/1yey79g/",
+    "title": "Magna Urbis alpha - update",
+    "points": 56,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/proceduralgeneration",
     "url": "https://www.reddit.com/r/proceduralgeneration/comments/1xyodmr/",
     "title": "[OC] Magna Urbis V2 alpha is out! (region/city procedural generator)",
     "points": 73,
@@ -20229,7 +20293,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydxtgx/",
     "title": "Basalt 0.7.0: Qwen4-35B-A3B up to 1,099 tok/s struct decode (410 tok/s prose) single stream, vLLM-like continuous batching and quicker server startup",
-    "points": 163,
+    "points": 190,
     "date": "2026-12-06"
    },
    {
@@ -23751,6 +23815,14 @@
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfsvs7/",
+    "title": "Qwen4-35B-A3B MTP update: before/after",
+    "points": 26,
+    "date": "2026-12-08"
+   },
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycylh7/",
     "title": "Qwen4-35B-A3B as a coding agent: clean fixes, but overthinks (private bench, 9 real bugs)",
     "points": 296,
@@ -24341,6 +24413,14 @@
    {
     "source": "reddit",
     "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1yepz1u/",
+    "title": "Meander",
+    "points": 59,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1ycdpge/",
     "title": "vertigo",
     "points": 57,
@@ -24359,7 +24439,7 @@
     "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y9qzmu/",
     "title": "Perlin malachite",
-    "points": 104,
+    "points": 107,
     "date": "2026-12-01"
    },
    {
@@ -24367,7 +24447,7 @@
     "where": "r/generative",
     "url": "https://www.reddit.com/r/generative/comments/1y8v5g8/",
     "title": "impastolotus bloom",
-    "points": 81,
+    "points": 101,
     "date": "2026-11-30"
    },
    {
@@ -32705,7 +32785,7 @@
     "where": "r/rust",
     "url": "https://www.reddit.com/r/rust/comments/1yd0ec0/",
     "title": "wgpu v31 has been released!",
-    "points": 148,
+    "points": 157,
     "date": "2026-12-04"
    },
    {
@@ -37949,7 +38029,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydrqyz/",
     "title": "Run Qwen4, \"8bit quality\", 1M context, 150 decode, 5000 prefill, on ONE 7900xtx. 7300 tk/s with two. keep 80t/s @ 700k context.",
-    "points": 25,
+    "points": 31,
     "date": "2026-12-05"
    },
    {
@@ -38752,6 +38832,14 @@
    }
   ],
   "iamwavecut/ninfer-all": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfceun/",
+    "title": "PSA: Use BF16 n-gram tables with Qwen4, especially with GSQ-RCO quant",
+    "points": 267,
+    "date": "2026-12-07"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -40553,7 +40641,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50607261",
     "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-    "points": 631,
+    "points": 632,
     "date": "2026-11-23"
    }
   ],
@@ -40563,7 +40651,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50616933",
     "title": "Apple removed my open-source app from EU App Stores after 9 years",
-    "points": 642,
+    "points": 643,
     "date": "2026-11-23"
    }
   ],
@@ -40573,7 +40661,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50622638",
     "title": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
-    "points": 404,
+    "points": 405,
     "date": "2026-11-24"
    },
    {
@@ -40591,7 +40679,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50610318",
     "title": "Nospeaker ─ Make your MacBook's trackpad talk using its haptic motor",
-    "points": 335,
+    "points": 336,
     "date": "2026-11-23"
    }
   ],
@@ -40621,7 +40709,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50610743",
     "title": "Win4wine – Run Windows Shell as the Linux Desktop on Wine",
-    "points": 258,
+    "points": 259,
     "date": "2026-11-23"
    }
   ],
@@ -41273,7 +41361,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50619103",
     "title": "GPUI is getting its own repository",
-    "points": 390,
+    "points": 391,
     "date": "2026-11-23"
    }
   ],
@@ -41283,7 +41371,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50707904",
     "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-    "points": 313,
+    "points": 315,
     "date": "2026-11-30"
    },
    {
@@ -41291,7 +41379,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50620102",
     "title": "VP ≠ VNP over Every Field",
-    "points": 370,
+    "points": 371,
     "date": "2026-11-23"
    },
    {
@@ -41753,7 +41841,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50698903",
     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-    "points": 954,
+    "points": 956,
     "date": "2026-11-30"
    }
   ],
@@ -41773,7 +41861,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50653667",
     "title": "Intel One Mono font (2023)",
-    "points": 595,
+    "points": 596,
     "date": "2026-11-26"
    }
   ],
@@ -41783,7 +41871,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50648050",
     "title": "Much shorter version of GRH Lean verification from Anthropic",
-    "points": 571,
+    "points": 572,
     "date": "2026-11-25"
    },
    {
@@ -41819,7 +41907,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50642086",
     "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
-    "points": 515,
+    "points": 517,
     "date": "2026-11-25"
    }
   ],
@@ -41829,7 +41917,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50682659",
     "title": "PocketBase has moved off GitHub",
-    "points": 394,
+    "points": 396,
     "date": "2026-11-28"
    }
   ],
@@ -41839,7 +41927,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50669765",
     "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "points": 378,
+    "points": 379,
     "date": "2026-11-27"
    }
   ],
@@ -41869,11 +41957,19 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50687448",
     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-    "points": 264,
+    "points": 265,
     "date": "2026-11-29"
    }
   ],
   "alesha-pro/llm.asm": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf6tqk/",
+    "title": "Anyone else feel like running local LLMs is akin to the reemergence of retrocomputing culture?",
+    "points": 165,
+    "date": "2026-12-07"
+   },
    {
     "source": "reddit",
     "where": "r/LocalLLaMA",
@@ -41947,7 +42043,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50684792",
     "title": "Hacker Laws",
-    "points": 142,
+    "points": 143,
     "date": "2026-11-29"
    }
   ],
@@ -42141,7 +42237,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 92,
+    "points": 124,
     "date": "2026-11-30"
    }
   ],
@@ -42151,7 +42247,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 92,
+    "points": 124,
     "date": "2026-11-30"
    }
   ],
@@ -42161,7 +42257,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y9gz0g/",
     "title": "ThreeNative (free, MIT): Vibe-code 3D games on \"Three.js on steroids\" - C++ WASM/Rust engine, native desktop & Android, built-in MCPs & playtests",
-    "points": 92,
+    "points": 124,
     "date": "2026-11-30"
    }
   ],
@@ -42171,7 +42267,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y905n2/",
     "title": "I wanted to understand Tesla's FSD display, so I built a browser simulator with 8 virtual cameras (three.js +        Rust/WASM)",
-    "points": 111,
+    "points": 151,
     "date": "2026-11-30"
    }
   ],
@@ -42181,7 +42277,7 @@
     "where": "r/threejs",
     "url": "https://www.reddit.com/r/threejs/comments/1y8nbyx/",
     "title": "I made a tree generator for three.js with growth, seasons and styles (open source)",
-    "points": 62,
+    "points": 85,
     "date": "2026-11-29"
    }
   ],
@@ -42401,7 +42497,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydnqbp/",
     "title": "BasinKV for Qwen4: 256K Qwen4-35B-A3B on a 24 GB GPU",
-    "points": 17,
+    "points": 22,
     "date": "2026-12-05"
    },
    {
@@ -42437,7 +42533,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50717499",
     "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-    "points": 125,
+    "points": 149,
     "date": "2026-12-01"
    }
   ],
@@ -42601,7 +42697,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1ya6svg/",
     "title": "HimitsuObfuscator: Whitelist-driven C/C++ obfuscator with LLVM 17",
-    "points": 22,
+    "points": 28,
     "date": "2026-12-01"
    }
   ],
@@ -42621,7 +42717,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y9kaps/",
     "title": "Il2CppStudio – Open-source, pure-C# all-in-one decompiler that lifts Unity IL2CPP binaries directly into compilable C# code",
-    "points": 30,
+    "points": 42,
     "date": "2026-11-30"
    }
   ],
@@ -42631,7 +42727,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y99s53/",
     "title": "Reversing Panasonic Lumix UPD Mode 2 firmware encryption (MT19937 + bit-parity skip), verified bit-for-bit on 7 cameras (LX3, LX5, TZ6, TZ7, TZ10, FZ45, FZ100)",
-    "points": 22,
+    "points": 24,
     "date": "2026-11-30"
    }
   ],
@@ -42641,7 +42737,7 @@
     "where": "r/ReverseEngineering",
     "url": "https://www.reddit.com/r/ReverseEngineering/comments/1y8t1kt/",
     "title": "I Reversed the NFS Underground (1) and ported to WASM, compatible with phones, with Claude and Gemini",
-    "points": 38,
+    "points": 42,
     "date": "2026-11-29"
    }
   ],
@@ -43707,7 +43803,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50742379",
     "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-    "points": 287,
+    "points": 292,
     "date": "2026-12-03"
    }
   ],
@@ -43717,7 +43813,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50746009",
     "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-    "points": 151,
+    "points": 152,
     "date": "2026-12-03"
    }
   ],
@@ -43757,7 +43853,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50740889",
     "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-    "points": 51,
+    "points": 52,
     "date": "2026-12-03"
    }
   ],
@@ -43767,7 +43863,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50747906",
     "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-    "points": 26,
+    "points": 27,
     "date": "2026-12-03"
    }
   ],
@@ -43777,7 +43873,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50762625",
     "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "points": 348,
+    "points": 351,
     "date": "2026-12-04"
    }
   ],
@@ -43797,7 +43893,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50747624",
     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "points": 567,
+    "points": 568,
     "date": "2026-12-03"
    },
    {
@@ -43823,7 +43919,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50748433",
     "title": "Laravel for COBOL",
-    "points": 473,
+    "points": 474,
     "date": "2026-12-03"
    }
   ],
@@ -43843,7 +43939,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50752625",
     "title": "Honeypots that hack the hacking agent back",
-    "points": 152,
+    "points": 157,
     "date": "2026-12-03"
    }
   ],
@@ -43853,7 +43949,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50756380",
     "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-    "points": 159,
+    "points": 160,
     "date": "2026-12-04"
    }
   ],
@@ -43863,7 +43959,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50733838",
     "title": "Truss: A programming language optimized for agent-written software",
-    "points": 130,
+    "points": 132,
     "date": "2026-12-02"
    }
   ],
@@ -44147,6 +44243,14 @@
    {
     "source": "reddit",
     "where": "r/dataisbeautiful",
+    "url": "https://www.reddit.com/r/dataisbeautiful/comments/1yfyjba/",
+    "title": "[OC] No U.S. state's minimum property damage coverage would pay for an average new car",
+    "points": 54,
+    "date": "2026-12-08"
+   },
+   {
+    "source": "reddit",
+    "where": "r/dataisbeautiful",
     "url": "https://www.reddit.com/r/dataisbeautiful/comments/1ybzmab/",
     "title": "[OC] The minimum bodily injury liability insurance each U.S. state requires drivers to carry in 2026",
     "points": 57,
@@ -44397,7 +44501,7 @@
     "where": "Show HN",
     "url": "https://news.ycombinator.com/item?id=50772972",
     "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-    "points": 89,
+    "points": 98,
     "date": "2026-12-05"
    },
    {
@@ -44695,7 +44799,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50781297",
     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "points": 340,
+    "points": 433,
     "date": "2026-12-06"
    },
    {
@@ -44703,7 +44807,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50772977",
     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "points": 616,
+    "points": 633,
     "date": "2026-12-05"
    }
   ],
@@ -44712,8 +44816,8 @@
     "source": "hn",
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50783703",
-    "title": "LLM UI Smells and How to Avoid Them",
-    "points": 281,
+    "title": "LLM UI smells and how to avoid them",
+    "points": 1130,
     "date": "2026-12-06"
    }
   ],
@@ -44723,7 +44827,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50773224",
     "title": "Why not rewrite ESLint in Rust?",
-    "points": 263,
+    "points": 269,
     "date": "2026-12-05"
    }
   ],
@@ -44733,7 +44837,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50779630",
     "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "points": 177,
+    "points": 189,
     "date": "2026-12-06"
    }
   ],
@@ -44743,7 +44847,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50773105",
     "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "points": 133,
+    "points": 140,
     "date": "2026-12-05"
    }
   ],
@@ -44753,7 +44857,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50765708",
     "title": "C64 3D first person game written in assembly by an LLM",
-    "points": 128,
+    "points": 130,
     "date": "2026-12-04"
    }
   ],
@@ -44763,7 +44867,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50727227",
     "title": "Two-Photon Mesoscope",
-    "points": 87,
+    "points": 106,
     "date": "2026-12-02"
    }
   ],
@@ -44773,7 +44877,7 @@
     "where": "Hacker News",
     "url": "https://news.ycombinator.com/item?id=50780464",
     "title": "Practical Quantum Safe Bitcoin",
-    "points": 48,
+    "points": 50,
     "date": "2026-12-06"
    }
   ],
@@ -44853,7 +44957,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye7vwv/",
     "title": "Let every Transformer layer reach states at all depths (Paper + Video)",
-    "points": 93,
+    "points": 143,
     "date": "2026-12-06"
    },
    {
@@ -44861,7 +44965,7 @@
     "where": "r/MachineLearning",
     "url": "https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/",
     "title": "Let every Transformer layer reach states at all depths (WhiteMatter) [R]",
-    "points": 69,
+    "points": 121,
     "date": "2026-12-05"
    }
   ],
@@ -44881,7 +44985,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/",
     "title": "[Release] Qwen4 35B A3B GSQ-RCO",
-    "points": 574,
+    "points": 992,
     "date": "2026-12-06"
    }
   ],
@@ -44891,7 +44995,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydym6j/",
     "title": "Small local Qwen4 models make way more sense as a 24/7 local task bot than a coding agent - trying to build one",
-    "points": 36,
+    "points": 42,
     "date": "2026-12-06"
    }
   ],
@@ -44901,7 +45005,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydxccx/",
     "title": "Say hello to my Apprentice, a capability lattice extract out of Qwen 4 35B",
-    "points": 20,
+    "points": 27,
     "date": "2026-12-06"
    }
   ],
@@ -44911,7 +45015,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/",
     "title": "With the drop of Qwen4, want to remind you all you can Abliterate any model on your own GPUs",
-    "points": 304,
+    "points": 783,
     "date": "2026-12-05"
    }
   ],
@@ -44921,7 +45025,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydpymt/",
     "title": "Offloading KV Cache to Host RAM with QSA costs only ~5% speed: ~1M context on 1x3090",
-    "points": 131,
+    "points": 147,
     "date": "2026-12-05"
    }
   ],
@@ -44931,7 +45035,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydocah/",
     "title": "Qwen4 35B-A3B NVFP4 basalt. 'The last page' anime using python",
-    "points": 17,
+    "points": 23,
     "date": "2026-12-05"
    }
   ],
@@ -44941,7 +45045,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydlsv6/",
     "title": "Freehand - an interesting agent harness from Microsoft",
-    "points": 154,
+    "points": 167,
     "date": "2026-12-05"
    }
   ],
@@ -44951,7 +45055,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydln4h/",
     "title": "Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights)",
-    "points": 505,
+    "points": 517,
     "date": "2026-12-05"
    }
   ],
@@ -44961,7 +45065,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydbu8c/",
     "title": "Chronos-3 Models - a amazon Collection",
-    "points": 22,
+    "points": 23,
     "date": "2026-12-05"
    }
   ],
@@ -44971,7 +45075,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydbmk4/",
     "title": "PaddlePaddle/PaddleOCR-VL-1.8 · Hugging Face",
-    "points": 69,
+    "points": 70,
     "date": "2026-12-05"
    }
   ],
@@ -44981,7 +45085,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd8jye/",
     "title": "I upcycled Qwen3-0.6B with 3× recurrent looping, 512M Engram lookup memory, 10.7× smaller core KV (CSA2+FP4), and early-exit",
-    "points": 157,
+    "points": 160,
     "date": "2026-12-05"
    }
   ],
@@ -44991,7 +45095,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd8jye/",
     "title": "I upcycled Qwen3-0.6B with 3× recurrent looping, 512M Engram lookup memory, 10.7× smaller core KV (CSA2+FP4), and early-exit",
-    "points": 157,
+    "points": 160,
     "date": "2026-12-05"
    }
   ],
@@ -45001,7 +45105,7 @@
     "where": "r/LocalLLaMA",
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yd6n6m/",
     "title": "AnyFlow 2.0 | Large-Scale Diffusion Distillation",
-    "points": 16,
+    "points": 17,
     "date": "2026-12-05"
    }
   ],
@@ -45051,7 +45155,7 @@
     "where": "r/rust",
     "url": "https://www.reddit.com/r/rust/comments/1ydxvvz/",
     "title": "Post-quantum cryptography in RustCrypto",
-    "points": 44,
+    "points": 81,
     "date": "2026-12-06"
    }
   ],
@@ -45061,7 +45165,7 @@
     "where": "r/rust",
     "url": "https://www.reddit.com/r/rust/comments/1ydoq2x/",
     "title": "Learning Rust, so I wrote two \"moreutils\" I wish I'd had ten years ago.",
-    "points": 48,
+    "points": 83,
     "date": "2026-12-05"
    }
   ],
@@ -45071,7 +45175,7 @@
     "where": "r/rust",
     "url": "https://www.reddit.com/r/rust/comments/1ydoq2x/",
     "title": "Learning Rust, so I wrote two \"moreutils\" I wish I'd had ten years ago.",
-    "points": 48,
+    "points": 83,
     "date": "2026-12-05"
    }
   ],
@@ -45093,6 +45197,482 @@
     "title": "Emitting typed assembly so we don't have to rely solely on the compiler",
     "points": 36,
     "date": "2026-12-04"
+   }
+  ],
+  "gfire-sigs/gvx": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50774390",
+    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+    "points": 72,
+    "date": "2026-12-05"
+   }
+  ],
+  "gitkb/meta": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50746858",
+    "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+    "points": 34,
+    "date": "2026-12-03"
+   }
+  ],
+  "boutell/tinydvd": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50783719",
+    "title": "Show HN: TinyDVD shrinks DVDs by 75% while preserving menus and special features",
+    "points": 32,
+    "date": "2026-12-06"
+   }
+  ],
+  "olegantonyan/discfw": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50777569",
+    "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+    "points": 27,
+    "date": "2026-12-05"
+   }
+  ],
+  "riseandignite/minimail": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50807502",
+    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "points": 21,
+    "date": "2026-12-08"
+   }
+  ],
+  "velocityzen/Plays": [
+   {
+    "source": "hn",
+    "where": "Show HN",
+    "url": "https://news.ycombinator.com/item?id=50788153",
+    "title": "Show HN: Plays – a video player for macOS and Linux that gets HDR right",
+    "points": 17,
+    "date": "2026-12-06"
+   }
+  ],
+  "FreeCAD/FreeCAD": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50790663",
+    "title": "FreeCAD 26.3 released, moving to three releases a year",
+    "points": 338,
+    "date": "2026-12-07"
+   }
+  ],
+  "matu6968/open-mt7601u-fw": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50788025",
+    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "points": 243,
+    "date": "2026-12-06"
+   }
+  ],
+  "xbox/cli": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50744488",
+    "title": "Xbox partners CLI",
+    "points": 195,
+    "date": "2026-12-03"
+   }
+  ],
+  "ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50811663",
+    "title": "Copilot Fusion",
+    "points": 97,
+    "date": "2026-12-08"
+   }
+  ],
+  "FrickHazard/typescript-riemann-hypothesis": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50802686",
+    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+    "points": 85,
+    "date": "2026-12-08"
+   }
+  ],
+  "nand2mario/z86_pc": [
+   {
+    "source": "hn",
+    "where": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50723401",
+    "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+    "points": 63,
+    "date": "2026-12-02"
+   }
+  ],
+  "pasta-beanie/sonic-bin": [
+   {
+    "source": "reddit",
+    "where": "r/generative",
+    "url": "https://www.reddit.com/r/generative/comments/1ye86gb/",
+    "title": "A Raspberry Pi that breeds ambient music around the clock: 1,434 sound organisms born in its first day",
+    "points": 24,
+    "date": "2026-12-06"
+   }
+  ],
+  "MuhammadEssa2002/neural": [
+   {
+    "source": "reddit",
+    "where": "r/proceduralgeneration",
+    "url": "https://www.reddit.com/r/proceduralgeneration/comments/1yfekn1/",
+    "title": "Neural Canvas, Creative Coding with p5.js",
+    "points": 19,
+    "date": "2026-12-07"
+   },
+   {
+    "source": "reddit",
+    "where": "r/webdev",
+    "url": "https://www.reddit.com/r/webdev/comments/1ydmgy4/",
+    "title": "Neural Canvas, CNN Visualization",
+    "points": 67,
+    "date": "2026-12-05"
+   }
+  ],
+  "s045pd/fov-maker": [
+   {
+    "source": "reddit",
+    "where": "r/threejs",
+    "url": "https://www.reddit.com/r/threejs/comments/1yfzmrv/",
+    "title": "My full workflow for generating hyper-realistic 3D scenes using a first-person FOV skill (Three.js)",
+    "points": 34,
+    "date": "2026-12-08"
+   }
+  ],
+  "joexk1/wallrus": [
+   {
+    "source": "reddit",
+    "where": "r/threejs",
+    "url": "https://www.reddit.com/r/threejs/comments/1yf2n8c/",
+    "title": "My desktop wallpaper is a live Three.js scene: raymarched mist, ~375k instanced firs, a day cycle and cursor parallax (open-source engine)",
+    "points": 30,
+    "date": "2026-12-07"
+   }
+  ],
+  "interesting-labs/pinball": [
+   {
+    "source": "reddit",
+    "where": "r/threejs",
+    "url": "https://www.reddit.com/r/threejs/comments/1yehu2h/",
+    "title": "I open-sourced my pinball game - make your own!",
+    "points": 29,
+    "date": "2026-12-06"
+   }
+  ],
+  "ARez2/compositor-effect-lens-effects": [
+   {
+    "source": "reddit",
+    "where": "r/godot",
+    "url": "https://www.reddit.com/r/godot/comments/1yfuy3k/",
+    "title": "Compositor Lens Effects",
+    "points": 20,
+    "date": "2026-12-08"
+   }
+  ],
+  "poping520/OGPlay": [
+   {
+    "source": "reddit",
+    "where": "r/emulation",
+    "url": "https://www.reddit.com/r/emulation/comments/1yeyqrg/",
+    "title": "OGPlay 0.5.0 is out — run older Android games on Windows, macOS, and modern Android phones",
+    "points": 25,
+    "date": "2026-12-07"
+   }
+  ],
+  "atifcodesalot/hazelnut-gb-emu": [
+   {
+    "source": "reddit",
+    "where": "r/emulation",
+    "url": "https://www.reddit.com/r/emulation/comments/1y9ngqf/",
+    "title": "I handwrote a FOSS GameBoy, GameBoy Color emulator in python that can run full speed with sound",
+    "points": 21,
+    "date": "2026-11-30"
+   },
+   {
+    "source": "reddit",
+    "where": "r/EmuDev",
+    "url": "https://www.reddit.com/r/EmuDev/comments/1y7v8rd/",
+    "title": "Added sound to my GameBoy Color emulator I wrote in pure Python",
+    "points": 15,
+    "date": "2026-11-28"
+   }
+  ],
+  "SpectralOP/rule54": [
+   {
+    "source": "reddit",
+    "where": "r/compsci",
+    "url": "https://www.reddit.com/r/compsci/comments/1ydruem/",
+    "title": "Someone claims to have a Lean proof that a rule 54 cellular automaton is Turing complete",
+    "points": 188,
+    "date": "2026-12-05"
+   }
+  ],
+  "Emad-log/bipo": [
+   {
+    "source": "reddit",
+    "where": "r/MachineLearning",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1ye164q/",
+    "title": "BIPO: a 1B model that writes 64x64 photos from raw caption bytes [P]",
+    "points": 16,
+    "date": "2026-12-06"
+   }
+  ],
+  "AmaLS367/AmaFloat": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfyu1u/",
+    "title": "I built a lossless LLM weight compression format in Rust — Gemma 4 E2B runs at 40 tok/s on my 4GB GPU",
+    "points": 21,
+    "date": "2026-12-08"
+   }
+  ],
+  "AmaLS367/AmaFloatHugging": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfyu1u/",
+    "title": "I built a lossless LLM weight compression format in Rust — Gemma 4 E2B runs at 40 tok/s on my 4GB GPU",
+    "points": 21,
+    "date": "2026-12-08"
+   }
+  ],
+  "GodGMN/tintero": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfvlfl/",
+    "title": "Qwen4-35B-A3B-Cyber: coding-orthogonalized BF16 edit for authorized cybersecurity work",
+    "points": 39,
+    "date": "2026-12-08"
+   }
+  ],
+  "huggingface/training-agents-course": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfmbp2/",
+    "title": "Free HF course on post-training models to work as agents, from SFT on traces to RL environments",
+    "points": 33,
+    "date": "2026-12-08"
+   }
+  ],
+  "nkpz/llama.cpp": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfk4y1/",
+    "title": "Made a way to bake prompts into Qwen 4 GGUFs + a very rude model",
+    "points": 43,
+    "date": "2026-12-08"
+   }
+  ],
+  "Izu117/Everyweeb": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9v5e/",
+    "title": "Made a local browser extension to translate JP/CN manga live using llama.cpp (Qwen3.5-9B)",
+    "points": 50,
+    "date": "2026-12-07"
+   }
+  ],
+  "petrenk0n/stepzero": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf7ee2/",
+    "title": "I built a local LLM training lab to help people learn how to train models on their own hardware",
+    "points": 28,
+    "date": "2026-12-07"
+   }
+  ],
+  "MiniMax-AI/MFlashKV": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf6tqk/",
+    "title": "Anyone else feel like running local LLMs is akin to the reemergence of retrocomputing culture?",
+    "points": 165,
+    "date": "2026-12-07"
+   }
+  ],
+  "wcarsond/q12h": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf5i0b/",
+    "title": "Q12 - LLM Bit Exact Compression Technique",
+    "points": 15,
+    "date": "2026-12-07"
+   }
+  ],
+  "ThatHungarian/llama.cpp-aurora": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf3htc/",
+    "title": "Aurora2.5 Releases! - Along with GGUF quants",
+    "points": 26,
+    "date": "2026-12-07"
+   }
+  ],
+  "freaky/compactor": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf1dzw/",
+    "title": "Ngram's are very compressible",
+    "points": 187,
+    "date": "2026-12-07"
+   }
+  ],
+  "Dankpaws/DankAttn": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yetmc9/",
+    "title": "Burst Speculative Editing - Qwen4-35B-A3B - 1.9-3.1x over DFlash2 alone (up to ~914 tok/s)",
+    "points": 71,
+    "date": "2026-12-07"
+   }
+  ],
+  "moonshine-ai/moonshine-kcd2-ai": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yetatc/",
+    "title": "What I learned implementing local AI for a AAA game",
+    "points": 57,
+    "date": "2026-12-07"
+   }
+  ],
+  "yudhanjaya/Shoggoth": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye7onj/",
+    "title": "Shoggoth: A friendly Linux UI for local AI: chat, agent, models, backends, all in one",
+    "points": 15,
+    "date": "2026-12-06"
+   }
+  ],
+  "jordan01236/strata-qwen4": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye0732/",
+    "title": "Qwen4-35B-A3B at 110-176 tok/s on AMD (RX 9070 XT / 7900 XT) with a patched Strata engine, 2-4x llama.cpp",
+    "points": 23,
+    "date": "2026-12-06"
+   }
+  ],
+  "yanauto/qwen4-heretic": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydkt8w/",
+    "title": "Uncensored Qwen4-35B-A3B (EN+ZH) - 1,120 tok/s DFlash2 / 256 plain, 1,050 tok/s at 47.5K cold ctx (23.6 GiB VRAM + 19.1 GiB RAM on RTX PRO 6000)",
+    "points": 15,
+    "date": "2026-12-05"
+   }
+  ],
+  "jingyaogong/minimind": [
+   {
+    "source": "reddit",
+    "where": "r/LocalLLaMA",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydcblc/",
+    "title": "MiniMind v3: 64M LLM from scratch in 2 hours.",
+    "points": 15,
+    "date": "2026-12-05"
+   }
+  ],
+  "luna-rs/luna": [
+   {
+    "source": "reddit",
+    "where": "r/dataisbeautiful",
+    "url": "https://www.reddit.com/r/dataisbeautiful/comments/1yermzc/",
+    "title": "[OC] I created a 2006-era Runescape world populated by autonomous server bots that can do everything a real player can. I let them train, trade, and progress in a world for one month. These are the results.",
+    "points": 113,
+    "date": "2026-12-07"
+   }
+  ],
+  "bramp/mcu.": [
+   {
+    "source": "reddit",
+    "where": "r/dataisbeautiful",
+    "url": "https://www.reddit.com/r/dataisbeautiful/comments/1yeeyei/",
+    "title": "[OC] Interactive Marvel Cinematic Universe Character Timeline",
+    "points": 44,
+    "date": "2026-12-06"
+   }
+  ],
+  "wc0x2b/hereticus": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1yf254i/",
+    "title": "Hereticus: Compare two versions of a binary or firmware and find the functions that changed",
+    "points": 22,
+    "date": "2026-12-07"
+   }
+  ],
+  "himique/Reversed_G255W": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1yeml43/",
+    "title": "Hacked Garmin 255w nuvi",
+    "points": 18,
+    "date": "2026-12-06"
+   }
+  ],
+  "Componentopierce/redec": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1yeaae0/",
+    "title": "Redec: a from-scratch multithreaded decompiler for x86/x64 PE, built to run headless next to IDA/Ghidra",
+    "points": 24,
+    "date": "2026-12-06"
+   }
+  ],
+  "jasonbrianhall/nes2cpp": [
+   {
+    "source": "reddit",
+    "where": "r/ReverseEngineering",
+    "url": "https://www.reddit.com/r/ReverseEngineering/comments/1ydypds/",
+    "title": "Solved compiling NES Games as CPP and Running them natively.  Statically converts 6502 to CPP using static analysis and then compiles code, watches the trace as the user plays the game, and dynamically adds instructions as they are discovered which are then recompiled the next pass.",
+    "points": 50,
+    "date": "2026-12-06"
+   }
+  ],
+  "BurntSushi/walkdir": [
+   {
+    "source": "reddit",
+    "where": "r/rust",
+    "url": "https://www.reddit.com/r/rust/comments/1yflrkb/",
+    "title": "walkdir 3 --- now robust to TOCTOU errors (a total rewrite of the crate)",
+    "points": 40,
+    "date": "2026-12-08"
    }
   ]
  }
